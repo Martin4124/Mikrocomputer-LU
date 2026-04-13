@@ -48,10 +48,23 @@ void GPIO_INIT() {
 	GPIO_InitStructure.Pin = LL_GPIO_PIN_7;
 	GPIO_InitStructure.Pull = LL_GPIO_PULL_NO;
 	
-   LL_GPIO_Init(GPIOA, &GPIO_InitStructure);
+  LL_GPIO_Init(GPIOA, &GPIO_InitStructure);
 	
+	//PWM Position GPIOs
+	LL_GPIO_StructInit(&GPIO_InitStructure);
+	GPIO_InitStructure.Mode = LL_GPIO_MODE_INPUT;
+	GPIO_InitStructure.Pull = LL_GPIO_PULL_NO;
 	
+	GPIO_InitStructure.Pin = LL_GPIO_PIN_1;
+	LL_GPIO_Init(GPIOA, &GPIO_InitStructure);
 	
+	GPIO_InitStructure.Pin = LL_GPIO_PIN_10 | LL_GPIO_PIN_14;
+	LL_GPIO_Init(GPIOB, &GPIO_InitStructure);
+	
+	GPIO_InitStructure.Pin = LL_GPIO_PIN_0 | LL_GPIO_PIN_2;
+	LL_GPIO_Init(GPIOC, &GPIO_InitStructure);
+
+		
 	
 	
 	

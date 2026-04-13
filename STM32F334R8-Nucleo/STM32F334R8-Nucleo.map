@@ -80,6 +80,21 @@ Section Cross References
     main.o(.ARM.exidx.text.TIM_INIT) refers to main.o(.text.TIM_INIT) for [Anonymous Symbol]
     main.o(.ARM.exidx.text.LL_TIM_EnableCounter) refers to main.o(.text.LL_TIM_EnableCounter) for [Anonymous Symbol]
     main.o(.ARM.exidx.text.LL_TIM_EnableIT_UPDATE) refers to main.o(.text.LL_TIM_EnableIT_UPDATE) for [Anonymous Symbol]
+    main.o(.text.ADC_INIT) refers to main.o(.text.LL_AHB1_GRP1_EnableClock) for LL_AHB1_GRP1_EnableClock
+    main.o(.text.ADC_INIT) refers to main.o(.text.LL_ADC_SetCommonClock) for LL_ADC_SetCommonClock
+    main.o(.text.ADC_INIT) refers to stm32f3xx_ll_adc.o(.text.LL_ADC_StructInit) for LL_ADC_StructInit
+    main.o(.text.ADC_INIT) refers to stm32f3xx_ll_adc.o(.text.LL_ADC_Init) for LL_ADC_Init
+    main.o(.text.ADC_INIT) refers to stm32f3xx_ll_adc.o(.text.LL_ADC_REG_StructInit) for LL_ADC_REG_StructInit
+    main.o(.text.ADC_INIT) refers to stm32f3xx_ll_adc.o(.text.LL_ADC_REG_Init) for LL_ADC_REG_Init
+    main.o(.text.ADC_INIT) refers to main.o(.text.LL_ADC_REG_SetSequencerRanks) for LL_ADC_REG_SetSequencerRanks
+    main.o(.text.ADC_INIT) refers to main.o(.text.LL_ADC_SetChannelSamplingTime) for LL_ADC_SetChannelSamplingTime
+    main.o(.text.ADC_INIT) refers to main.o(.text.LL_ADC_EnableInternalRegulator) for LL_ADC_EnableInternalRegulator
+    main.o(.ARM.exidx.text.ADC_INIT) refers to main.o(.text.ADC_INIT) for [Anonymous Symbol]
+    main.o(.ARM.exidx.text.LL_AHB1_GRP1_EnableClock) refers to main.o(.text.LL_AHB1_GRP1_EnableClock) for [Anonymous Symbol]
+    main.o(.ARM.exidx.text.LL_ADC_SetCommonClock) refers to main.o(.text.LL_ADC_SetCommonClock) for [Anonymous Symbol]
+    main.o(.ARM.exidx.text.LL_ADC_REG_SetSequencerRanks) refers to main.o(.text.LL_ADC_REG_SetSequencerRanks) for [Anonymous Symbol]
+    main.o(.ARM.exidx.text.LL_ADC_SetChannelSamplingTime) refers to main.o(.text.LL_ADC_SetChannelSamplingTime) for [Anonymous Symbol]
+    main.o(.ARM.exidx.text.LL_ADC_EnableInternalRegulator) refers to main.o(.text.LL_ADC_EnableInternalRegulator) for [Anonymous Symbol]
     main.o(.text.USART2_IRQHandler) refers to main.o(.text.LL_USART_ReceiveData8) for LL_USART_ReceiveData8
     main.o(.text.USART2_IRQHandler) refers to main.o(.text.send_spi_cmd) for send_spi_cmd
     main.o(.text.USART2_IRQHandler) refers to main.o(.bss.current_spi_cmd) for current_spi_cmd
@@ -514,6 +529,18 @@ Removing Unused input sections from the image.
     Removing main.o(.ARM.exidx.text.TIM_INIT), (8 bytes).
     Removing main.o(.ARM.exidx.text.LL_TIM_EnableCounter), (8 bytes).
     Removing main.o(.ARM.exidx.text.LL_TIM_EnableIT_UPDATE), (8 bytes).
+    Removing main.o(.text.ADC_INIT), (126 bytes).
+    Removing main.o(.ARM.exidx.text.ADC_INIT), (8 bytes).
+    Removing main.o(.text.LL_AHB1_GRP1_EnableClock), (34 bytes).
+    Removing main.o(.ARM.exidx.text.LL_AHB1_GRP1_EnableClock), (8 bytes).
+    Removing main.o(.text.LL_ADC_SetCommonClock), (26 bytes).
+    Removing main.o(.ARM.exidx.text.LL_ADC_SetCommonClock), (8 bytes).
+    Removing main.o(.text.LL_ADC_REG_SetSequencerRanks), (104 bytes).
+    Removing main.o(.ARM.exidx.text.LL_ADC_REG_SetSequencerRanks), (8 bytes).
+    Removing main.o(.text.LL_ADC_SetChannelSamplingTime), (202 bytes).
+    Removing main.o(.ARM.exidx.text.LL_ADC_SetChannelSamplingTime), (8 bytes).
+    Removing main.o(.text.LL_ADC_EnableInternalRegulator), (40 bytes).
+    Removing main.o(.ARM.exidx.text.LL_ADC_EnableInternalRegulator), (8 bytes).
     Removing main.o(.ARM.exidx.text.USART2_IRQHandler), (8 bytes).
     Removing main.o(.ARM.exidx.text.LL_USART_ReceiveData8), (8 bytes).
     Removing main.o(.ARM.exidx.text.TIM3_IRQHandler), (8 bytes).
@@ -853,7 +880,7 @@ Removing Unused input sections from the image.
     Removing system_stm32f3xx.o(.ARM.exidx.text.SystemCoreClockUpdate), (8 bytes).
     Removing startup_stm32f334x8.o(HEAP), (512 bytes).
 
-368 unused section(s) (total 11192 bytes) removed from the image.
+380 unused section(s) (total 11772 bytes) removed from the image.
 
 ==============================================================================
 
@@ -909,156 +936,156 @@ Image Symbol Table
     [Anonymous Symbol]                       0x080001e4   Section        0  stm32f3xx_it.o(.text.BusFault_Handler)
     [Anonymous Symbol]                       0x080001e8   Section        0  stm32f3xx_it.o(.text.DebugMon_Handler)
     [Anonymous Symbol]                       0x080001ec   Section        0  gpio_init.o(.text.GPIO_INIT)
-    [Anonymous Symbol]                       0x080002a0   Section        0  stm32f3xx_it.o(.text.HardFault_Handler)
-    LL_AHB1_GRP1_EnableClock                 0x080002a5   Thumb Code    34  gpio_init.o(.text.LL_AHB1_GRP1_EnableClock)
-    [Anonymous Symbol]                       0x080002a4   Section        0  gpio_init.o(.text.LL_AHB1_GRP1_EnableClock)
-    LL_APB1_GRP1_EnableClock                 0x080002c9   Thumb Code    34  main.o(.text.LL_APB1_GRP1_EnableClock)
-    [Anonymous Symbol]                       0x080002c8   Section        0  main.o(.text.LL_APB1_GRP1_EnableClock)
-    LL_APB2_GRP1_EnableClock                 0x080002ed   Thumb Code    34  main.o(.text.LL_APB2_GRP1_EnableClock)
-    [Anonymous Symbol]                       0x080002ec   Section        0  main.o(.text.LL_APB2_GRP1_EnableClock)
-    LL_FLASH_SetLatency                      0x08000311   Thumb Code    28  main.o(.text.LL_FLASH_SetLatency)
-    [Anonymous Symbol]                       0x08000310   Section        0  main.o(.text.LL_FLASH_SetLatency)
-    [Anonymous Symbol]                       0x0800032c   Section        0  stm32f3xx_ll_gpio.o(.text.LL_GPIO_Init)
-    LL_GPIO_SetAFPin_0_7                     0x08000431   Thumb Code   124  stm32f3xx_ll_gpio.o(.text.LL_GPIO_SetAFPin_0_7)
-    [Anonymous Symbol]                       0x08000430   Section        0  stm32f3xx_ll_gpio.o(.text.LL_GPIO_SetAFPin_0_7)
-    LL_GPIO_SetAFPin_8_15                    0x080004ad   Thumb Code   128  stm32f3xx_ll_gpio.o(.text.LL_GPIO_SetAFPin_8_15)
-    [Anonymous Symbol]                       0x080004ac   Section        0  stm32f3xx_ll_gpio.o(.text.LL_GPIO_SetAFPin_8_15)
-    LL_GPIO_SetPinMode                       0x0800052d   Thumb Code   124  stm32f3xx_ll_gpio.o(.text.LL_GPIO_SetPinMode)
-    [Anonymous Symbol]                       0x0800052c   Section        0  stm32f3xx_ll_gpio.o(.text.LL_GPIO_SetPinMode)
-    LL_GPIO_SetPinOutputType                 0x080005a9   Thumb Code    30  stm32f3xx_ll_gpio.o(.text.LL_GPIO_SetPinOutputType)
-    [Anonymous Symbol]                       0x080005a8   Section        0  stm32f3xx_ll_gpio.o(.text.LL_GPIO_SetPinOutputType)
-    LL_GPIO_SetPinPull                       0x080005c9   Thumb Code   124  stm32f3xx_ll_gpio.o(.text.LL_GPIO_SetPinPull)
-    [Anonymous Symbol]                       0x080005c8   Section        0  stm32f3xx_ll_gpio.o(.text.LL_GPIO_SetPinPull)
-    LL_GPIO_SetPinSpeed                      0x08000645   Thumb Code   124  stm32f3xx_ll_gpio.o(.text.LL_GPIO_SetPinSpeed)
-    [Anonymous Symbol]                       0x08000644   Section        0  stm32f3xx_ll_gpio.o(.text.LL_GPIO_SetPinSpeed)
-    [Anonymous Symbol]                       0x080006c0   Section        0  stm32f3xx_ll_gpio.o(.text.LL_GPIO_StructInit)
-    LL_GPIO_TogglePin                        0x080006e9   Thumb Code    34  main.o(.text.LL_GPIO_TogglePin)
-    [Anonymous Symbol]                       0x080006e8   Section        0  main.o(.text.LL_GPIO_TogglePin)
-    [Anonymous Symbol]                       0x0800070c   Section        0  stm32f3xx_ll_utils.o(.text.LL_Init1msTick)
-    LL_InitTick                              0x08000721   Thumb Code    54  stm32f3xx_ll_utils.o(.text.LL_InitTick)
-    [Anonymous Symbol]                       0x08000720   Section        0  stm32f3xx_ll_utils.o(.text.LL_InitTick)
-    LL_RCC_GetAHBPrescaler                   0x08000759   Thumb Code    16  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetAHBPrescaler)
-    [Anonymous Symbol]                       0x08000758   Section        0  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetAHBPrescaler)
-    LL_RCC_GetAPB1Prescaler                  0x08000769   Thumb Code    16  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetAPB1Prescaler)
-    [Anonymous Symbol]                       0x08000768   Section        0  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetAPB1Prescaler)
-    LL_RCC_GetAPB2Prescaler                  0x08000779   Thumb Code    16  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetAPB2Prescaler)
-    [Anonymous Symbol]                       0x08000778   Section        0  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetAPB2Prescaler)
-    LL_RCC_GetSysClkSource                   0x08000789   Thumb Code    16  main.o(.text.LL_RCC_GetSysClkSource)
-    [Anonymous Symbol]                       0x08000788   Section        0  main.o(.text.LL_RCC_GetSysClkSource)
-    LL_RCC_GetSysClkSource                   0x08000799   Thumb Code    16  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetSysClkSource)
-    [Anonymous Symbol]                       0x08000798   Section        0  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetSysClkSource)
-    [Anonymous Symbol]                       0x080007a8   Section        0  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetSystemClocksFreq)
-    [Anonymous Symbol]                       0x080007e0   Section        0  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetUSARTClockFreq)
-    LL_RCC_GetUSARTClockSource               0x08000855   Thumb Code    30  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetUSARTClockSource)
-    [Anonymous Symbol]                       0x08000854   Section        0  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetUSARTClockSource)
-    LL_RCC_HSI_Enable                        0x08000875   Thumb Code    18  main.o(.text.LL_RCC_HSI_Enable)
-    [Anonymous Symbol]                       0x08000874   Section        0  main.o(.text.LL_RCC_HSI_Enable)
-    LL_RCC_HSI_IsReady                       0x08000889   Thumb Code    16  main.o(.text.LL_RCC_HSI_IsReady)
-    [Anonymous Symbol]                       0x08000888   Section        0  main.o(.text.LL_RCC_HSI_IsReady)
-    LL_RCC_HSI_IsReady                       0x08000899   Thumb Code    16  stm32f3xx_ll_rcc.o(.text.LL_RCC_HSI_IsReady)
-    [Anonymous Symbol]                       0x08000898   Section        0  stm32f3xx_ll_rcc.o(.text.LL_RCC_HSI_IsReady)
-    LL_RCC_LSE_IsReady                       0x080008a9   Thumb Code    16  stm32f3xx_ll_rcc.o(.text.LL_RCC_LSE_IsReady)
-    [Anonymous Symbol]                       0x080008a8   Section        0  stm32f3xx_ll_rcc.o(.text.LL_RCC_LSE_IsReady)
-    LL_RCC_PLL_ConfigDomain_SYS              0x080008b9   Thumb Code    56  main.o(.text.LL_RCC_PLL_ConfigDomain_SYS)
-    [Anonymous Symbol]                       0x080008b8   Section        0  main.o(.text.LL_RCC_PLL_ConfigDomain_SYS)
-    LL_RCC_PLL_Enable                        0x080008f1   Thumb Code    18  main.o(.text.LL_RCC_PLL_Enable)
-    [Anonymous Symbol]                       0x080008f0   Section        0  main.o(.text.LL_RCC_PLL_Enable)
-    LL_RCC_PLL_GetMainSource                 0x08000905   Thumb Code    16  stm32f3xx_ll_rcc.o(.text.LL_RCC_PLL_GetMainSource)
-    [Anonymous Symbol]                       0x08000904   Section        0  stm32f3xx_ll_rcc.o(.text.LL_RCC_PLL_GetMainSource)
-    LL_RCC_PLL_GetMultiplicator              0x08000915   Thumb Code    16  stm32f3xx_ll_rcc.o(.text.LL_RCC_PLL_GetMultiplicator)
-    [Anonymous Symbol]                       0x08000914   Section        0  stm32f3xx_ll_rcc.o(.text.LL_RCC_PLL_GetMultiplicator)
-    LL_RCC_PLL_GetPrediv                     0x08000925   Thumb Code    16  stm32f3xx_ll_rcc.o(.text.LL_RCC_PLL_GetPrediv)
-    [Anonymous Symbol]                       0x08000924   Section        0  stm32f3xx_ll_rcc.o(.text.LL_RCC_PLL_GetPrediv)
-    LL_RCC_PLL_IsReady                       0x08000935   Thumb Code    16  main.o(.text.LL_RCC_PLL_IsReady)
-    [Anonymous Symbol]                       0x08000934   Section        0  main.o(.text.LL_RCC_PLL_IsReady)
-    LL_RCC_SetAHBPrescaler                   0x08000945   Thumb Code    28  main.o(.text.LL_RCC_SetAHBPrescaler)
-    [Anonymous Symbol]                       0x08000944   Section        0  main.o(.text.LL_RCC_SetAHBPrescaler)
-    LL_RCC_SetAPB1Prescaler                  0x08000961   Thumb Code    28  main.o(.text.LL_RCC_SetAPB1Prescaler)
-    [Anonymous Symbol]                       0x08000960   Section        0  main.o(.text.LL_RCC_SetAPB1Prescaler)
-    LL_RCC_SetAPB2Prescaler                  0x0800097d   Thumb Code    28  main.o(.text.LL_RCC_SetAPB2Prescaler)
-    [Anonymous Symbol]                       0x0800097c   Section        0  main.o(.text.LL_RCC_SetAPB2Prescaler)
-    LL_RCC_SetSysClkSource                   0x08000999   Thumb Code    28  main.o(.text.LL_RCC_SetSysClkSource)
-    [Anonymous Symbol]                       0x08000998   Section        0  main.o(.text.LL_RCC_SetSysClkSource)
-    LL_SPI_Enable                            0x080009b5   Thumb Code    18  main.o(.text.LL_SPI_Enable)
-    [Anonymous Symbol]                       0x080009b4   Section        0  main.o(.text.LL_SPI_Enable)
-    [Anonymous Symbol]                       0x080009c8   Section        0  stm32f3xx_ll_spi.o(.text.LL_SPI_Init)
-    LL_SPI_IsActiveFlag_TXE                  0x08000a79   Thumb Code    16  main.o(.text.LL_SPI_IsActiveFlag_TXE)
-    [Anonymous Symbol]                       0x08000a78   Section        0  main.o(.text.LL_SPI_IsActiveFlag_TXE)
-    LL_SPI_IsEnabled                         0x08000a89   Thumb Code    16  stm32f3xx_ll_spi.o(.text.LL_SPI_IsEnabled)
-    [Anonymous Symbol]                       0x08000a88   Section        0  stm32f3xx_ll_spi.o(.text.LL_SPI_IsEnabled)
-    LL_SPI_SetCRCPolynomial                  0x08000a99   Thumb Code    18  stm32f3xx_ll_spi.o(.text.LL_SPI_SetCRCPolynomial)
-    [Anonymous Symbol]                       0x08000a98   Section        0  stm32f3xx_ll_spi.o(.text.LL_SPI_SetCRCPolynomial)
-    LL_SPI_SetRxFIFOThreshold                0x08000aad   Thumb Code    26  stm32f3xx_ll_spi.o(.text.LL_SPI_SetRxFIFOThreshold)
-    [Anonymous Symbol]                       0x08000aac   Section        0  stm32f3xx_ll_spi.o(.text.LL_SPI_SetRxFIFOThreshold)
-    [Anonymous Symbol]                       0x08000ac8   Section        0  stm32f3xx_ll_spi.o(.text.LL_SPI_StructInit)
-    LL_SPI_TransmitData8                     0x08000b01   Thumb Code    26  main.o(.text.LL_SPI_TransmitData8)
-    [Anonymous Symbol]                       0x08000b00   Section        0  main.o(.text.LL_SPI_TransmitData8)
-    [Anonymous Symbol]                       0x08000b1c   Section        0  stm32f3xx_ll_utils.o(.text.LL_SetSystemCoreClock)
-    LL_TIM_ClearFlag_UPDATE                  0x08000b31   Thumb Code    16  main.o(.text.LL_TIM_ClearFlag_UPDATE)
-    [Anonymous Symbol]                       0x08000b30   Section        0  main.o(.text.LL_TIM_ClearFlag_UPDATE)
-    LL_TIM_EnableCounter                     0x08000b41   Thumb Code    18  main.o(.text.LL_TIM_EnableCounter)
-    [Anonymous Symbol]                       0x08000b40   Section        0  main.o(.text.LL_TIM_EnableCounter)
-    LL_TIM_EnableIT_UPDATE                   0x08000b55   Thumb Code    18  main.o(.text.LL_TIM_EnableIT_UPDATE)
-    [Anonymous Symbol]                       0x08000b54   Section        0  main.o(.text.LL_TIM_EnableIT_UPDATE)
-    LL_TIM_GenerateEvent_UPDATE              0x08000b69   Thumb Code    18  stm32f3xx_ll_tim.o(.text.LL_TIM_GenerateEvent_UPDATE)
-    [Anonymous Symbol]                       0x08000b68   Section        0  stm32f3xx_ll_tim.o(.text.LL_TIM_GenerateEvent_UPDATE)
-    [Anonymous Symbol]                       0x08000b7c   Section        0  stm32f3xx_ll_tim.o(.text.LL_TIM_Init)
-    LL_TIM_IsActiveFlag_UPDATE               0x08000ca1   Thumb Code    16  main.o(.text.LL_TIM_IsActiveFlag_UPDATE)
-    [Anonymous Symbol]                       0x08000ca0   Section        0  main.o(.text.LL_TIM_IsActiveFlag_UPDATE)
-    LL_TIM_SetAutoReload                     0x08000cb1   Thumb Code    16  stm32f3xx_ll_tim.o(.text.LL_TIM_SetAutoReload)
-    [Anonymous Symbol]                       0x08000cb0   Section        0  stm32f3xx_ll_tim.o(.text.LL_TIM_SetAutoReload)
-    LL_TIM_SetPrescaler                      0x08000cc1   Thumb Code    16  stm32f3xx_ll_tim.o(.text.LL_TIM_SetPrescaler)
-    [Anonymous Symbol]                       0x08000cc0   Section        0  stm32f3xx_ll_tim.o(.text.LL_TIM_SetPrescaler)
-    LL_TIM_SetRepetitionCounter              0x08000cd1   Thumb Code    16  stm32f3xx_ll_tim.o(.text.LL_TIM_SetRepetitionCounter)
-    [Anonymous Symbol]                       0x08000cd0   Section        0  stm32f3xx_ll_tim.o(.text.LL_TIM_SetRepetitionCounter)
-    [Anonymous Symbol]                       0x08000ce0   Section        0  stm32f3xx_ll_tim.o(.text.LL_TIM_StructInit)
-    LL_USART_Enable                          0x08000d05   Thumb Code    18  main.o(.text.LL_USART_Enable)
-    [Anonymous Symbol]                       0x08000d04   Section        0  main.o(.text.LL_USART_Enable)
-    LL_USART_EnableIT_RXNE                   0x08000d19   Thumb Code    42  main.o(.text.LL_USART_EnableIT_RXNE)
-    [Anonymous Symbol]                       0x08000d18   Section        0  main.o(.text.LL_USART_EnableIT_RXNE)
-    [Anonymous Symbol]                       0x08000d44   Section        0  stm32f3xx_ll_usart.o(.text.LL_USART_Init)
-    LL_USART_IsEnabled                       0x08000e25   Thumb Code    16  stm32f3xx_ll_usart.o(.text.LL_USART_IsEnabled)
-    [Anonymous Symbol]                       0x08000e24   Section        0  stm32f3xx_ll_usart.o(.text.LL_USART_IsEnabled)
-    LL_USART_ReceiveData8                    0x08000e35   Thumb Code    14  main.o(.text.LL_USART_ReceiveData8)
-    [Anonymous Symbol]                       0x08000e34   Section        0  main.o(.text.LL_USART_ReceiveData8)
-    LL_USART_SetBaudRate                     0x08000e45   Thumb Code    94  stm32f3xx_ll_usart.o(.text.LL_USART_SetBaudRate)
-    [Anonymous Symbol]                       0x08000e44   Section        0  stm32f3xx_ll_usart.o(.text.LL_USART_SetBaudRate)
-    LL_USART_SetHWFlowCtrl                   0x08000ea5   Thumb Code    26  stm32f3xx_ll_usart.o(.text.LL_USART_SetHWFlowCtrl)
-    [Anonymous Symbol]                       0x08000ea4   Section        0  stm32f3xx_ll_usart.o(.text.LL_USART_SetHWFlowCtrl)
-    LL_USART_SetStopBitsLength               0x08000ec1   Thumb Code    26  stm32f3xx_ll_usart.o(.text.LL_USART_SetStopBitsLength)
-    [Anonymous Symbol]                       0x08000ec0   Section        0  stm32f3xx_ll_usart.o(.text.LL_USART_SetStopBitsLength)
-    [Anonymous Symbol]                       0x08000edc   Section        0  stm32f3xx_ll_usart.o(.text.LL_USART_StructInit)
-    [Anonymous Symbol]                       0x08000f08   Section        0  stm32f3xx_it.o(.text.MemManage_Handler)
-    [Anonymous Symbol]                       0x08000f0c   Section        0  stm32f3xx_it.o(.text.NMI_Handler)
-    NVIC_EncodePriority                      0x08000f11   Thumb Code   108  main.o(.text.NVIC_EncodePriority)
-    [Anonymous Symbol]                       0x08000f10   Section        0  main.o(.text.NVIC_EncodePriority)
-    [Anonymous Symbol]                       0x08000f7c   Section        0  stm32f3xx_it.o(.text.PendSV_Handler)
-    [Anonymous Symbol]                       0x08000f80   Section        0  stm32f3xx_ll_rcc.o(.text.RCC_GetHCLKClockFreq)
-    [Anonymous Symbol]                       0x08000fa8   Section        0  stm32f3xx_ll_rcc.o(.text.RCC_GetPCLK1ClockFreq)
-    [Anonymous Symbol]                       0x08000fcc   Section        0  stm32f3xx_ll_rcc.o(.text.RCC_GetPCLK2ClockFreq)
-    [Anonymous Symbol]                       0x08000ff0   Section        0  stm32f3xx_ll_rcc.o(.text.RCC_GetSystemClockFreq)
-    [Anonymous Symbol]                       0x08001048   Section        0  stm32f3xx_ll_rcc.o(.text.RCC_PLL_GetFreqDomain_SYS)
-    [Anonymous Symbol]                       0x080010e0   Section        0  main.o(.text.SPI_INIT)
-    [Anonymous Symbol]                       0x08001134   Section        0  stm32f3xx_it.o(.text.SVC_Handler)
-    [Anonymous Symbol]                       0x08001138   Section        0  stm32f3xx_it.o(.text.SysTick_Handler)
-    [Anonymous Symbol]                       0x0800113c   Section        0  main.o(.text.SystemClock_Config)
-    [Anonymous Symbol]                       0x080011c0   Section        0  system_stm32f3xx.o(.text.SystemInit)
-    [Anonymous Symbol]                       0x08001258   Section        0  main.o(.text.TIM3_IRQHandler)
-    [Anonymous Symbol]                       0x0800128c   Section        0  main.o(.text.TIM_INIT)
-    [Anonymous Symbol]                       0x080012f8   Section        0  main.o(.text.UART_INIT)
-    [Anonymous Symbol]                       0x08001370   Section        0  main.o(.text.USART2_IRQHandler)
-    [Anonymous Symbol]                       0x08001420   Section        0  stm32f3xx_it.o(.text.UsageFault_Handler)
-    __NVIC_EnableIRQ                         0x08001425   Thumb Code    48  main.o(.text.__NVIC_EnableIRQ)
-    [Anonymous Symbol]                       0x08001424   Section        0  main.o(.text.__NVIC_EnableIRQ)
-    __NVIC_SetPriority                       0x08001455   Thumb Code    66  main.o(.text.__NVIC_SetPriority)
-    [Anonymous Symbol]                       0x08001454   Section        0  main.o(.text.__NVIC_SetPriority)
-    __NVIC_SetPriorityGrouping               0x08001499   Thumb Code    60  main.o(.text.__NVIC_SetPriorityGrouping)
-    [Anonymous Symbol]                       0x08001498   Section        0  main.o(.text.__NVIC_SetPriorityGrouping)
-    [Anonymous Symbol]                       0x080014d4   Section        0  main.o(.text.main)
-    [Anonymous Symbol]                       0x08001514   Section        0  main.o(.text.send_spi_cmd)
-    i.__scatterload_copy                     0x08001544   Section       14  handlers.o(i.__scatterload_copy)
-    i.__scatterload_null                     0x08001552   Section        2  handlers.o(i.__scatterload_null)
-    i.__scatterload_zeroinit                 0x08001554   Section       14  handlers.o(i.__scatterload_zeroinit)
+    [Anonymous Symbol]                       0x080002b8   Section        0  stm32f3xx_it.o(.text.HardFault_Handler)
+    LL_AHB1_GRP1_EnableClock                 0x080002bd   Thumb Code    34  gpio_init.o(.text.LL_AHB1_GRP1_EnableClock)
+    [Anonymous Symbol]                       0x080002bc   Section        0  gpio_init.o(.text.LL_AHB1_GRP1_EnableClock)
+    LL_APB1_GRP1_EnableClock                 0x080002e1   Thumb Code    34  main.o(.text.LL_APB1_GRP1_EnableClock)
+    [Anonymous Symbol]                       0x080002e0   Section        0  main.o(.text.LL_APB1_GRP1_EnableClock)
+    LL_APB2_GRP1_EnableClock                 0x08000305   Thumb Code    34  main.o(.text.LL_APB2_GRP1_EnableClock)
+    [Anonymous Symbol]                       0x08000304   Section        0  main.o(.text.LL_APB2_GRP1_EnableClock)
+    LL_FLASH_SetLatency                      0x08000329   Thumb Code    28  main.o(.text.LL_FLASH_SetLatency)
+    [Anonymous Symbol]                       0x08000328   Section        0  main.o(.text.LL_FLASH_SetLatency)
+    [Anonymous Symbol]                       0x08000344   Section        0  stm32f3xx_ll_gpio.o(.text.LL_GPIO_Init)
+    LL_GPIO_SetAFPin_0_7                     0x08000449   Thumb Code   124  stm32f3xx_ll_gpio.o(.text.LL_GPIO_SetAFPin_0_7)
+    [Anonymous Symbol]                       0x08000448   Section        0  stm32f3xx_ll_gpio.o(.text.LL_GPIO_SetAFPin_0_7)
+    LL_GPIO_SetAFPin_8_15                    0x080004c5   Thumb Code   128  stm32f3xx_ll_gpio.o(.text.LL_GPIO_SetAFPin_8_15)
+    [Anonymous Symbol]                       0x080004c4   Section        0  stm32f3xx_ll_gpio.o(.text.LL_GPIO_SetAFPin_8_15)
+    LL_GPIO_SetPinMode                       0x08000545   Thumb Code   124  stm32f3xx_ll_gpio.o(.text.LL_GPIO_SetPinMode)
+    [Anonymous Symbol]                       0x08000544   Section        0  stm32f3xx_ll_gpio.o(.text.LL_GPIO_SetPinMode)
+    LL_GPIO_SetPinOutputType                 0x080005c1   Thumb Code    30  stm32f3xx_ll_gpio.o(.text.LL_GPIO_SetPinOutputType)
+    [Anonymous Symbol]                       0x080005c0   Section        0  stm32f3xx_ll_gpio.o(.text.LL_GPIO_SetPinOutputType)
+    LL_GPIO_SetPinPull                       0x080005e1   Thumb Code   124  stm32f3xx_ll_gpio.o(.text.LL_GPIO_SetPinPull)
+    [Anonymous Symbol]                       0x080005e0   Section        0  stm32f3xx_ll_gpio.o(.text.LL_GPIO_SetPinPull)
+    LL_GPIO_SetPinSpeed                      0x0800065d   Thumb Code   124  stm32f3xx_ll_gpio.o(.text.LL_GPIO_SetPinSpeed)
+    [Anonymous Symbol]                       0x0800065c   Section        0  stm32f3xx_ll_gpio.o(.text.LL_GPIO_SetPinSpeed)
+    [Anonymous Symbol]                       0x080006d8   Section        0  stm32f3xx_ll_gpio.o(.text.LL_GPIO_StructInit)
+    LL_GPIO_TogglePin                        0x08000701   Thumb Code    34  main.o(.text.LL_GPIO_TogglePin)
+    [Anonymous Symbol]                       0x08000700   Section        0  main.o(.text.LL_GPIO_TogglePin)
+    [Anonymous Symbol]                       0x08000724   Section        0  stm32f3xx_ll_utils.o(.text.LL_Init1msTick)
+    LL_InitTick                              0x08000739   Thumb Code    54  stm32f3xx_ll_utils.o(.text.LL_InitTick)
+    [Anonymous Symbol]                       0x08000738   Section        0  stm32f3xx_ll_utils.o(.text.LL_InitTick)
+    LL_RCC_GetAHBPrescaler                   0x08000771   Thumb Code    16  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetAHBPrescaler)
+    [Anonymous Symbol]                       0x08000770   Section        0  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetAHBPrescaler)
+    LL_RCC_GetAPB1Prescaler                  0x08000781   Thumb Code    16  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetAPB1Prescaler)
+    [Anonymous Symbol]                       0x08000780   Section        0  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetAPB1Prescaler)
+    LL_RCC_GetAPB2Prescaler                  0x08000791   Thumb Code    16  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetAPB2Prescaler)
+    [Anonymous Symbol]                       0x08000790   Section        0  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetAPB2Prescaler)
+    LL_RCC_GetSysClkSource                   0x080007a1   Thumb Code    16  main.o(.text.LL_RCC_GetSysClkSource)
+    [Anonymous Symbol]                       0x080007a0   Section        0  main.o(.text.LL_RCC_GetSysClkSource)
+    LL_RCC_GetSysClkSource                   0x080007b1   Thumb Code    16  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetSysClkSource)
+    [Anonymous Symbol]                       0x080007b0   Section        0  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetSysClkSource)
+    [Anonymous Symbol]                       0x080007c0   Section        0  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetSystemClocksFreq)
+    [Anonymous Symbol]                       0x080007f8   Section        0  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetUSARTClockFreq)
+    LL_RCC_GetUSARTClockSource               0x0800086d   Thumb Code    30  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetUSARTClockSource)
+    [Anonymous Symbol]                       0x0800086c   Section        0  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetUSARTClockSource)
+    LL_RCC_HSI_Enable                        0x0800088d   Thumb Code    18  main.o(.text.LL_RCC_HSI_Enable)
+    [Anonymous Symbol]                       0x0800088c   Section        0  main.o(.text.LL_RCC_HSI_Enable)
+    LL_RCC_HSI_IsReady                       0x080008a1   Thumb Code    16  main.o(.text.LL_RCC_HSI_IsReady)
+    [Anonymous Symbol]                       0x080008a0   Section        0  main.o(.text.LL_RCC_HSI_IsReady)
+    LL_RCC_HSI_IsReady                       0x080008b1   Thumb Code    16  stm32f3xx_ll_rcc.o(.text.LL_RCC_HSI_IsReady)
+    [Anonymous Symbol]                       0x080008b0   Section        0  stm32f3xx_ll_rcc.o(.text.LL_RCC_HSI_IsReady)
+    LL_RCC_LSE_IsReady                       0x080008c1   Thumb Code    16  stm32f3xx_ll_rcc.o(.text.LL_RCC_LSE_IsReady)
+    [Anonymous Symbol]                       0x080008c0   Section        0  stm32f3xx_ll_rcc.o(.text.LL_RCC_LSE_IsReady)
+    LL_RCC_PLL_ConfigDomain_SYS              0x080008d1   Thumb Code    56  main.o(.text.LL_RCC_PLL_ConfigDomain_SYS)
+    [Anonymous Symbol]                       0x080008d0   Section        0  main.o(.text.LL_RCC_PLL_ConfigDomain_SYS)
+    LL_RCC_PLL_Enable                        0x08000909   Thumb Code    18  main.o(.text.LL_RCC_PLL_Enable)
+    [Anonymous Symbol]                       0x08000908   Section        0  main.o(.text.LL_RCC_PLL_Enable)
+    LL_RCC_PLL_GetMainSource                 0x0800091d   Thumb Code    16  stm32f3xx_ll_rcc.o(.text.LL_RCC_PLL_GetMainSource)
+    [Anonymous Symbol]                       0x0800091c   Section        0  stm32f3xx_ll_rcc.o(.text.LL_RCC_PLL_GetMainSource)
+    LL_RCC_PLL_GetMultiplicator              0x0800092d   Thumb Code    16  stm32f3xx_ll_rcc.o(.text.LL_RCC_PLL_GetMultiplicator)
+    [Anonymous Symbol]                       0x0800092c   Section        0  stm32f3xx_ll_rcc.o(.text.LL_RCC_PLL_GetMultiplicator)
+    LL_RCC_PLL_GetPrediv                     0x0800093d   Thumb Code    16  stm32f3xx_ll_rcc.o(.text.LL_RCC_PLL_GetPrediv)
+    [Anonymous Symbol]                       0x0800093c   Section        0  stm32f3xx_ll_rcc.o(.text.LL_RCC_PLL_GetPrediv)
+    LL_RCC_PLL_IsReady                       0x0800094d   Thumb Code    16  main.o(.text.LL_RCC_PLL_IsReady)
+    [Anonymous Symbol]                       0x0800094c   Section        0  main.o(.text.LL_RCC_PLL_IsReady)
+    LL_RCC_SetAHBPrescaler                   0x0800095d   Thumb Code    28  main.o(.text.LL_RCC_SetAHBPrescaler)
+    [Anonymous Symbol]                       0x0800095c   Section        0  main.o(.text.LL_RCC_SetAHBPrescaler)
+    LL_RCC_SetAPB1Prescaler                  0x08000979   Thumb Code    28  main.o(.text.LL_RCC_SetAPB1Prescaler)
+    [Anonymous Symbol]                       0x08000978   Section        0  main.o(.text.LL_RCC_SetAPB1Prescaler)
+    LL_RCC_SetAPB2Prescaler                  0x08000995   Thumb Code    28  main.o(.text.LL_RCC_SetAPB2Prescaler)
+    [Anonymous Symbol]                       0x08000994   Section        0  main.o(.text.LL_RCC_SetAPB2Prescaler)
+    LL_RCC_SetSysClkSource                   0x080009b1   Thumb Code    28  main.o(.text.LL_RCC_SetSysClkSource)
+    [Anonymous Symbol]                       0x080009b0   Section        0  main.o(.text.LL_RCC_SetSysClkSource)
+    LL_SPI_Enable                            0x080009cd   Thumb Code    18  main.o(.text.LL_SPI_Enable)
+    [Anonymous Symbol]                       0x080009cc   Section        0  main.o(.text.LL_SPI_Enable)
+    [Anonymous Symbol]                       0x080009e0   Section        0  stm32f3xx_ll_spi.o(.text.LL_SPI_Init)
+    LL_SPI_IsActiveFlag_TXE                  0x08000a91   Thumb Code    16  main.o(.text.LL_SPI_IsActiveFlag_TXE)
+    [Anonymous Symbol]                       0x08000a90   Section        0  main.o(.text.LL_SPI_IsActiveFlag_TXE)
+    LL_SPI_IsEnabled                         0x08000aa1   Thumb Code    16  stm32f3xx_ll_spi.o(.text.LL_SPI_IsEnabled)
+    [Anonymous Symbol]                       0x08000aa0   Section        0  stm32f3xx_ll_spi.o(.text.LL_SPI_IsEnabled)
+    LL_SPI_SetCRCPolynomial                  0x08000ab1   Thumb Code    18  stm32f3xx_ll_spi.o(.text.LL_SPI_SetCRCPolynomial)
+    [Anonymous Symbol]                       0x08000ab0   Section        0  stm32f3xx_ll_spi.o(.text.LL_SPI_SetCRCPolynomial)
+    LL_SPI_SetRxFIFOThreshold                0x08000ac5   Thumb Code    26  stm32f3xx_ll_spi.o(.text.LL_SPI_SetRxFIFOThreshold)
+    [Anonymous Symbol]                       0x08000ac4   Section        0  stm32f3xx_ll_spi.o(.text.LL_SPI_SetRxFIFOThreshold)
+    [Anonymous Symbol]                       0x08000ae0   Section        0  stm32f3xx_ll_spi.o(.text.LL_SPI_StructInit)
+    LL_SPI_TransmitData8                     0x08000b19   Thumb Code    26  main.o(.text.LL_SPI_TransmitData8)
+    [Anonymous Symbol]                       0x08000b18   Section        0  main.o(.text.LL_SPI_TransmitData8)
+    [Anonymous Symbol]                       0x08000b34   Section        0  stm32f3xx_ll_utils.o(.text.LL_SetSystemCoreClock)
+    LL_TIM_ClearFlag_UPDATE                  0x08000b49   Thumb Code    16  main.o(.text.LL_TIM_ClearFlag_UPDATE)
+    [Anonymous Symbol]                       0x08000b48   Section        0  main.o(.text.LL_TIM_ClearFlag_UPDATE)
+    LL_TIM_EnableCounter                     0x08000b59   Thumb Code    18  main.o(.text.LL_TIM_EnableCounter)
+    [Anonymous Symbol]                       0x08000b58   Section        0  main.o(.text.LL_TIM_EnableCounter)
+    LL_TIM_EnableIT_UPDATE                   0x08000b6d   Thumb Code    18  main.o(.text.LL_TIM_EnableIT_UPDATE)
+    [Anonymous Symbol]                       0x08000b6c   Section        0  main.o(.text.LL_TIM_EnableIT_UPDATE)
+    LL_TIM_GenerateEvent_UPDATE              0x08000b81   Thumb Code    18  stm32f3xx_ll_tim.o(.text.LL_TIM_GenerateEvent_UPDATE)
+    [Anonymous Symbol]                       0x08000b80   Section        0  stm32f3xx_ll_tim.o(.text.LL_TIM_GenerateEvent_UPDATE)
+    [Anonymous Symbol]                       0x08000b94   Section        0  stm32f3xx_ll_tim.o(.text.LL_TIM_Init)
+    LL_TIM_IsActiveFlag_UPDATE               0x08000cb9   Thumb Code    16  main.o(.text.LL_TIM_IsActiveFlag_UPDATE)
+    [Anonymous Symbol]                       0x08000cb8   Section        0  main.o(.text.LL_TIM_IsActiveFlag_UPDATE)
+    LL_TIM_SetAutoReload                     0x08000cc9   Thumb Code    16  stm32f3xx_ll_tim.o(.text.LL_TIM_SetAutoReload)
+    [Anonymous Symbol]                       0x08000cc8   Section        0  stm32f3xx_ll_tim.o(.text.LL_TIM_SetAutoReload)
+    LL_TIM_SetPrescaler                      0x08000cd9   Thumb Code    16  stm32f3xx_ll_tim.o(.text.LL_TIM_SetPrescaler)
+    [Anonymous Symbol]                       0x08000cd8   Section        0  stm32f3xx_ll_tim.o(.text.LL_TIM_SetPrescaler)
+    LL_TIM_SetRepetitionCounter              0x08000ce9   Thumb Code    16  stm32f3xx_ll_tim.o(.text.LL_TIM_SetRepetitionCounter)
+    [Anonymous Symbol]                       0x08000ce8   Section        0  stm32f3xx_ll_tim.o(.text.LL_TIM_SetRepetitionCounter)
+    [Anonymous Symbol]                       0x08000cf8   Section        0  stm32f3xx_ll_tim.o(.text.LL_TIM_StructInit)
+    LL_USART_Enable                          0x08000d1d   Thumb Code    18  main.o(.text.LL_USART_Enable)
+    [Anonymous Symbol]                       0x08000d1c   Section        0  main.o(.text.LL_USART_Enable)
+    LL_USART_EnableIT_RXNE                   0x08000d31   Thumb Code    42  main.o(.text.LL_USART_EnableIT_RXNE)
+    [Anonymous Symbol]                       0x08000d30   Section        0  main.o(.text.LL_USART_EnableIT_RXNE)
+    [Anonymous Symbol]                       0x08000d5c   Section        0  stm32f3xx_ll_usart.o(.text.LL_USART_Init)
+    LL_USART_IsEnabled                       0x08000e3d   Thumb Code    16  stm32f3xx_ll_usart.o(.text.LL_USART_IsEnabled)
+    [Anonymous Symbol]                       0x08000e3c   Section        0  stm32f3xx_ll_usart.o(.text.LL_USART_IsEnabled)
+    LL_USART_ReceiveData8                    0x08000e4d   Thumb Code    14  main.o(.text.LL_USART_ReceiveData8)
+    [Anonymous Symbol]                       0x08000e4c   Section        0  main.o(.text.LL_USART_ReceiveData8)
+    LL_USART_SetBaudRate                     0x08000e5d   Thumb Code    94  stm32f3xx_ll_usart.o(.text.LL_USART_SetBaudRate)
+    [Anonymous Symbol]                       0x08000e5c   Section        0  stm32f3xx_ll_usart.o(.text.LL_USART_SetBaudRate)
+    LL_USART_SetHWFlowCtrl                   0x08000ebd   Thumb Code    26  stm32f3xx_ll_usart.o(.text.LL_USART_SetHWFlowCtrl)
+    [Anonymous Symbol]                       0x08000ebc   Section        0  stm32f3xx_ll_usart.o(.text.LL_USART_SetHWFlowCtrl)
+    LL_USART_SetStopBitsLength               0x08000ed9   Thumb Code    26  stm32f3xx_ll_usart.o(.text.LL_USART_SetStopBitsLength)
+    [Anonymous Symbol]                       0x08000ed8   Section        0  stm32f3xx_ll_usart.o(.text.LL_USART_SetStopBitsLength)
+    [Anonymous Symbol]                       0x08000ef4   Section        0  stm32f3xx_ll_usart.o(.text.LL_USART_StructInit)
+    [Anonymous Symbol]                       0x08000f20   Section        0  stm32f3xx_it.o(.text.MemManage_Handler)
+    [Anonymous Symbol]                       0x08000f24   Section        0  stm32f3xx_it.o(.text.NMI_Handler)
+    NVIC_EncodePriority                      0x08000f29   Thumb Code   108  main.o(.text.NVIC_EncodePriority)
+    [Anonymous Symbol]                       0x08000f28   Section        0  main.o(.text.NVIC_EncodePriority)
+    [Anonymous Symbol]                       0x08000f94   Section        0  stm32f3xx_it.o(.text.PendSV_Handler)
+    [Anonymous Symbol]                       0x08000f98   Section        0  stm32f3xx_ll_rcc.o(.text.RCC_GetHCLKClockFreq)
+    [Anonymous Symbol]                       0x08000fc0   Section        0  stm32f3xx_ll_rcc.o(.text.RCC_GetPCLK1ClockFreq)
+    [Anonymous Symbol]                       0x08000fe4   Section        0  stm32f3xx_ll_rcc.o(.text.RCC_GetPCLK2ClockFreq)
+    [Anonymous Symbol]                       0x08001008   Section        0  stm32f3xx_ll_rcc.o(.text.RCC_GetSystemClockFreq)
+    [Anonymous Symbol]                       0x08001060   Section        0  stm32f3xx_ll_rcc.o(.text.RCC_PLL_GetFreqDomain_SYS)
+    [Anonymous Symbol]                       0x080010f8   Section        0  main.o(.text.SPI_INIT)
+    [Anonymous Symbol]                       0x0800114c   Section        0  stm32f3xx_it.o(.text.SVC_Handler)
+    [Anonymous Symbol]                       0x08001150   Section        0  stm32f3xx_it.o(.text.SysTick_Handler)
+    [Anonymous Symbol]                       0x08001154   Section        0  main.o(.text.SystemClock_Config)
+    [Anonymous Symbol]                       0x080011d8   Section        0  system_stm32f3xx.o(.text.SystemInit)
+    [Anonymous Symbol]                       0x08001270   Section        0  main.o(.text.TIM3_IRQHandler)
+    [Anonymous Symbol]                       0x080012a4   Section        0  main.o(.text.TIM_INIT)
+    [Anonymous Symbol]                       0x08001310   Section        0  main.o(.text.UART_INIT)
+    [Anonymous Symbol]                       0x08001388   Section        0  main.o(.text.USART2_IRQHandler)
+    [Anonymous Symbol]                       0x08001438   Section        0  stm32f3xx_it.o(.text.UsageFault_Handler)
+    __NVIC_EnableIRQ                         0x0800143d   Thumb Code    48  main.o(.text.__NVIC_EnableIRQ)
+    [Anonymous Symbol]                       0x0800143c   Section        0  main.o(.text.__NVIC_EnableIRQ)
+    __NVIC_SetPriority                       0x0800146d   Thumb Code    66  main.o(.text.__NVIC_SetPriority)
+    [Anonymous Symbol]                       0x0800146c   Section        0  main.o(.text.__NVIC_SetPriority)
+    __NVIC_SetPriorityGrouping               0x080014b1   Thumb Code    60  main.o(.text.__NVIC_SetPriorityGrouping)
+    [Anonymous Symbol]                       0x080014b0   Section        0  main.o(.text.__NVIC_SetPriorityGrouping)
+    [Anonymous Symbol]                       0x080014ec   Section        0  main.o(.text.main)
+    [Anonymous Symbol]                       0x0800152c   Section        0  main.o(.text.send_spi_cmd)
+    i.__scatterload_copy                     0x0800155c   Section       14  handlers.o(i.__scatterload_copy)
+    i.__scatterload_null                     0x0800156a   Section        2  handlers.o(i.__scatterload_null)
+    i.__scatterload_zeroinit                 0x0800156c   Section       14  handlers.o(i.__scatterload_zeroinit)
     STACK                                    0x20000018   Section     1024  startup_stm32f334x8.o(STACK)
 
     Global Symbols
@@ -1136,47 +1163,47 @@ Image Symbol Table
     __scatterload_rt2                        0x080001c1   Thumb Code     0  init.o(.text)
     BusFault_Handler                         0x080001e5   Thumb Code     4  stm32f3xx_it.o(.text.BusFault_Handler)
     DebugMon_Handler                         0x080001e9   Thumb Code     2  stm32f3xx_it.o(.text.DebugMon_Handler)
-    GPIO_INIT                                0x080001ed   Thumb Code   178  gpio_init.o(.text.GPIO_INIT)
-    HardFault_Handler                        0x080002a1   Thumb Code     4  stm32f3xx_it.o(.text.HardFault_Handler)
-    LL_GPIO_Init                             0x0800032d   Thumb Code   258  stm32f3xx_ll_gpio.o(.text.LL_GPIO_Init)
-    LL_GPIO_StructInit                       0x080006c1   Thumb Code    40  stm32f3xx_ll_gpio.o(.text.LL_GPIO_StructInit)
-    LL_Init1msTick                           0x0800070d   Thumb Code    20  stm32f3xx_ll_utils.o(.text.LL_Init1msTick)
-    LL_RCC_GetSystemClocksFreq               0x080007a9   Thumb Code    54  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetSystemClocksFreq)
-    LL_RCC_GetUSARTClockFreq                 0x080007e1   Thumb Code   114  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetUSARTClockFreq)
-    LL_SPI_Init                              0x080009c9   Thumb Code   174  stm32f3xx_ll_spi.o(.text.LL_SPI_Init)
-    LL_SPI_StructInit                        0x08000ac9   Thumb Code    56  stm32f3xx_ll_spi.o(.text.LL_SPI_StructInit)
-    LL_SetSystemCoreClock                    0x08000b1d   Thumb Code    20  stm32f3xx_ll_utils.o(.text.LL_SetSystemCoreClock)
-    LL_TIM_Init                              0x08000b7d   Thumb Code   292  stm32f3xx_ll_tim.o(.text.LL_TIM_Init)
-    LL_TIM_StructInit                        0x08000ce1   Thumb Code    34  stm32f3xx_ll_tim.o(.text.LL_TIM_StructInit)
-    LL_USART_Init                            0x08000d45   Thumb Code   224  stm32f3xx_ll_usart.o(.text.LL_USART_Init)
-    LL_USART_StructInit                      0x08000edd   Thumb Code    44  stm32f3xx_ll_usart.o(.text.LL_USART_StructInit)
-    MemManage_Handler                        0x08000f09   Thumb Code     4  stm32f3xx_it.o(.text.MemManage_Handler)
-    NMI_Handler                              0x08000f0d   Thumb Code     2  stm32f3xx_it.o(.text.NMI_Handler)
-    PendSV_Handler                           0x08000f7d   Thumb Code     2  stm32f3xx_it.o(.text.PendSV_Handler)
-    RCC_GetHCLKClockFreq                     0x08000f81   Thumb Code    38  stm32f3xx_ll_rcc.o(.text.RCC_GetHCLKClockFreq)
-    RCC_GetPCLK1ClockFreq                    0x08000fa9   Thumb Code    36  stm32f3xx_ll_rcc.o(.text.RCC_GetPCLK1ClockFreq)
-    RCC_GetPCLK2ClockFreq                    0x08000fcd   Thumb Code    36  stm32f3xx_ll_rcc.o(.text.RCC_GetPCLK2ClockFreq)
-    RCC_GetSystemClockFreq                   0x08000ff1   Thumb Code    86  stm32f3xx_ll_rcc.o(.text.RCC_GetSystemClockFreq)
-    RCC_PLL_GetFreqDomain_SYS                0x08001049   Thumb Code   150  stm32f3xx_ll_rcc.o(.text.RCC_PLL_GetFreqDomain_SYS)
-    SPI_INIT                                 0x080010e1   Thumb Code    84  main.o(.text.SPI_INIT)
-    SVC_Handler                              0x08001135   Thumb Code     2  stm32f3xx_it.o(.text.SVC_Handler)
-    SysTick_Handler                          0x08001139   Thumb Code     2  stm32f3xx_it.o(.text.SysTick_Handler)
-    SystemClock_Config                       0x0800113d   Thumb Code   130  main.o(.text.SystemClock_Config)
-    SystemInit                               0x080011c1   Thumb Code   150  system_stm32f3xx.o(.text.SystemInit)
-    TIM3_IRQHandler                          0x08001259   Thumb Code    50  main.o(.text.TIM3_IRQHandler)
-    TIM_INIT                                 0x0800128d   Thumb Code   106  main.o(.text.TIM_INIT)
-    UART_INIT                                0x080012f9   Thumb Code   120  main.o(.text.UART_INIT)
-    USART2_IRQHandler                        0x08001371   Thumb Code   174  main.o(.text.USART2_IRQHandler)
-    UsageFault_Handler                       0x08001421   Thumb Code     4  stm32f3xx_it.o(.text.UsageFault_Handler)
-    main                                     0x080014d5   Thumb Code    62  main.o(.text.main)
-    send_spi_cmd                             0x08001515   Thumb Code    48  main.o(.text.send_spi_cmd)
-    __scatterload_copy                       0x08001545   Thumb Code    14  handlers.o(i.__scatterload_copy)
-    __scatterload_null                       0x08001553   Thumb Code     2  handlers.o(i.__scatterload_null)
-    __scatterload_zeroinit                   0x08001555   Thumb Code    14  handlers.o(i.__scatterload_zeroinit)
-    AHBPrescTable                            0x08001562   Data          16  system_stm32f3xx.o(.rodata.AHBPrescTable)
-    APBPrescTable                            0x08001572   Data           8  system_stm32f3xx.o(.rodata.APBPrescTable)
-    Region$$Table$$Base                      0x0800157c   Number         0  anon$$obj.o(Region$$Table)
-    Region$$Table$$Limit                     0x0800159c   Number         0  anon$$obj.o(Region$$Table)
+    GPIO_INIT                                0x080001ed   Thumb Code   204  gpio_init.o(.text.GPIO_INIT)
+    HardFault_Handler                        0x080002b9   Thumb Code     4  stm32f3xx_it.o(.text.HardFault_Handler)
+    LL_GPIO_Init                             0x08000345   Thumb Code   258  stm32f3xx_ll_gpio.o(.text.LL_GPIO_Init)
+    LL_GPIO_StructInit                       0x080006d9   Thumb Code    40  stm32f3xx_ll_gpio.o(.text.LL_GPIO_StructInit)
+    LL_Init1msTick                           0x08000725   Thumb Code    20  stm32f3xx_ll_utils.o(.text.LL_Init1msTick)
+    LL_RCC_GetSystemClocksFreq               0x080007c1   Thumb Code    54  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetSystemClocksFreq)
+    LL_RCC_GetUSARTClockFreq                 0x080007f9   Thumb Code   114  stm32f3xx_ll_rcc.o(.text.LL_RCC_GetUSARTClockFreq)
+    LL_SPI_Init                              0x080009e1   Thumb Code   174  stm32f3xx_ll_spi.o(.text.LL_SPI_Init)
+    LL_SPI_StructInit                        0x08000ae1   Thumb Code    56  stm32f3xx_ll_spi.o(.text.LL_SPI_StructInit)
+    LL_SetSystemCoreClock                    0x08000b35   Thumb Code    20  stm32f3xx_ll_utils.o(.text.LL_SetSystemCoreClock)
+    LL_TIM_Init                              0x08000b95   Thumb Code   292  stm32f3xx_ll_tim.o(.text.LL_TIM_Init)
+    LL_TIM_StructInit                        0x08000cf9   Thumb Code    34  stm32f3xx_ll_tim.o(.text.LL_TIM_StructInit)
+    LL_USART_Init                            0x08000d5d   Thumb Code   224  stm32f3xx_ll_usart.o(.text.LL_USART_Init)
+    LL_USART_StructInit                      0x08000ef5   Thumb Code    44  stm32f3xx_ll_usart.o(.text.LL_USART_StructInit)
+    MemManage_Handler                        0x08000f21   Thumb Code     4  stm32f3xx_it.o(.text.MemManage_Handler)
+    NMI_Handler                              0x08000f25   Thumb Code     2  stm32f3xx_it.o(.text.NMI_Handler)
+    PendSV_Handler                           0x08000f95   Thumb Code     2  stm32f3xx_it.o(.text.PendSV_Handler)
+    RCC_GetHCLKClockFreq                     0x08000f99   Thumb Code    38  stm32f3xx_ll_rcc.o(.text.RCC_GetHCLKClockFreq)
+    RCC_GetPCLK1ClockFreq                    0x08000fc1   Thumb Code    36  stm32f3xx_ll_rcc.o(.text.RCC_GetPCLK1ClockFreq)
+    RCC_GetPCLK2ClockFreq                    0x08000fe5   Thumb Code    36  stm32f3xx_ll_rcc.o(.text.RCC_GetPCLK2ClockFreq)
+    RCC_GetSystemClockFreq                   0x08001009   Thumb Code    86  stm32f3xx_ll_rcc.o(.text.RCC_GetSystemClockFreq)
+    RCC_PLL_GetFreqDomain_SYS                0x08001061   Thumb Code   150  stm32f3xx_ll_rcc.o(.text.RCC_PLL_GetFreqDomain_SYS)
+    SPI_INIT                                 0x080010f9   Thumb Code    84  main.o(.text.SPI_INIT)
+    SVC_Handler                              0x0800114d   Thumb Code     2  stm32f3xx_it.o(.text.SVC_Handler)
+    SysTick_Handler                          0x08001151   Thumb Code     2  stm32f3xx_it.o(.text.SysTick_Handler)
+    SystemClock_Config                       0x08001155   Thumb Code   130  main.o(.text.SystemClock_Config)
+    SystemInit                               0x080011d9   Thumb Code   150  system_stm32f3xx.o(.text.SystemInit)
+    TIM3_IRQHandler                          0x08001271   Thumb Code    50  main.o(.text.TIM3_IRQHandler)
+    TIM_INIT                                 0x080012a5   Thumb Code   106  main.o(.text.TIM_INIT)
+    UART_INIT                                0x08001311   Thumb Code   120  main.o(.text.UART_INIT)
+    USART2_IRQHandler                        0x08001389   Thumb Code   174  main.o(.text.USART2_IRQHandler)
+    UsageFault_Handler                       0x08001439   Thumb Code     4  stm32f3xx_it.o(.text.UsageFault_Handler)
+    main                                     0x080014ed   Thumb Code    62  main.o(.text.main)
+    send_spi_cmd                             0x0800152d   Thumb Code    48  main.o(.text.send_spi_cmd)
+    __scatterload_copy                       0x0800155d   Thumb Code    14  handlers.o(i.__scatterload_copy)
+    __scatterload_null                       0x0800156b   Thumb Code     2  handlers.o(i.__scatterload_null)
+    __scatterload_zeroinit                   0x0800156d   Thumb Code    14  handlers.o(i.__scatterload_zeroinit)
+    AHBPrescTable                            0x0800157a   Data          16  system_stm32f3xx.o(.rodata.AHBPrescTable)
+    APBPrescTable                            0x0800158a   Data           8  system_stm32f3xx.o(.rodata.APBPrescTable)
+    Region$$Table$$Base                      0x08001594   Number         0  anon$$obj.o(Region$$Table)
+    Region$$Table$$Limit                     0x080015b4   Number         0  anon$$obj.o(Region$$Table)
     SystemCoreClock                          0x20000000   Data           4  system_stm32f3xx.o(.data.SystemCoreClock)
     current_spi_cmd                          0x20000008   Data           1  main.o(.bss.current_spi_cmd)
     encoded_priority                         0x2000000c   Data           4  main.o(.bss.encoded_priority)
@@ -1191,181 +1218,180 @@ Memory Map of the image
 
   Image Entry point : 0x08000189
 
-  Load Region LR_IROM1 (Base: 0x08000000, Size: 0x000015a8, Max: 0x00010000, ABSOLUTE)
+  Load Region LR_IROM1 (Base: 0x08000000, Size: 0x000015c0, Max: 0x00010000, ABSOLUTE)
 
-    Execution Region ER_IROM1 (Exec base: 0x08000000, Load base: 0x08000000, Size: 0x0000159c, Max: 0x00010000, ABSOLUTE)
+    Execution Region ER_IROM1 (Exec base: 0x08000000, Load base: 0x08000000, Size: 0x000015b4, Max: 0x00010000, ABSOLUTE)
 
     Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
 
-    0x08000000   0x08000000   0x00000188   Data   RO          541    RESET               startup_stm32f334x8.o
-    0x08000188   0x08000188   0x00000000   Code   RO          548  * .ARM.Collect$$$$00000000  mc_w.l(entry.o)
-    0x08000188   0x08000188   0x00000004   Code   RO          551    .ARM.Collect$$$$00000001  mc_w.l(entry2.o)
-    0x0800018c   0x0800018c   0x00000004   Code   RO          554    .ARM.Collect$$$$00000004  mc_w.l(entry5.o)
-    0x08000190   0x08000190   0x00000000   Code   RO          556    .ARM.Collect$$$$00000008  mc_w.l(entry7b.o)
-    0x08000190   0x08000190   0x00000000   Code   RO          558    .ARM.Collect$$$$0000000A  mc_w.l(entry8b.o)
-    0x08000190   0x08000190   0x00000008   Code   RO          559    .ARM.Collect$$$$0000000B  mc_w.l(entry9a.o)
-    0x08000198   0x08000198   0x00000000   Code   RO          561    .ARM.Collect$$$$0000000D  mc_w.l(entry10a.o)
-    0x08000198   0x08000198   0x00000000   Code   RO          563    .ARM.Collect$$$$0000000F  mc_w.l(entry11a.o)
-    0x08000198   0x08000198   0x00000004   Code   RO          552    .ARM.Collect$$$$00002712  mc_w.l(entry2.o)
-    0x0800019c   0x0800019c   0x00000024   Code   RO          542    .text               startup_stm32f334x8.o
-    0x080001c0   0x080001c0   0x00000024   Code   RO          565    .text               mc_w.l(init.o)
+    0x08000000   0x08000000   0x00000188   Data   RO          553    RESET               startup_stm32f334x8.o
+    0x08000188   0x08000188   0x00000000   Code   RO          560  * .ARM.Collect$$$$00000000  mc_w.l(entry.o)
+    0x08000188   0x08000188   0x00000004   Code   RO          563    .ARM.Collect$$$$00000001  mc_w.l(entry2.o)
+    0x0800018c   0x0800018c   0x00000004   Code   RO          566    .ARM.Collect$$$$00000004  mc_w.l(entry5.o)
+    0x08000190   0x08000190   0x00000000   Code   RO          568    .ARM.Collect$$$$00000008  mc_w.l(entry7b.o)
+    0x08000190   0x08000190   0x00000000   Code   RO          570    .ARM.Collect$$$$0000000A  mc_w.l(entry8b.o)
+    0x08000190   0x08000190   0x00000008   Code   RO          571    .ARM.Collect$$$$0000000B  mc_w.l(entry9a.o)
+    0x08000198   0x08000198   0x00000000   Code   RO          573    .ARM.Collect$$$$0000000D  mc_w.l(entry10a.o)
+    0x08000198   0x08000198   0x00000000   Code   RO          575    .ARM.Collect$$$$0000000F  mc_w.l(entry11a.o)
+    0x08000198   0x08000198   0x00000004   Code   RO          564    .ARM.Collect$$$$00002712  mc_w.l(entry2.o)
+    0x0800019c   0x0800019c   0x00000024   Code   RO          554    .text               startup_stm32f334x8.o
+    0x080001c0   0x080001c0   0x00000024   Code   RO          577    .text               mc_w.l(init.o)
     0x080001e4   0x080001e4   0x00000004   Code   RO            8    .text.BusFault_Handler  stm32f3xx_it.o
     0x080001e8   0x080001e8   0x00000002   Code   RO           14    .text.DebugMon_Handler  stm32f3xx_it.o
     0x080001ea   0x080001ea   0x00000002   PAD
-    0x080001ec   0x080001ec   0x000000b2   Code   RO          112    .text.GPIO_INIT     gpio_init.o
-    0x0800029e   0x0800029e   0x00000002   PAD
-    0x080002a0   0x080002a0   0x00000004   Code   RO            4    .text.HardFault_Handler  stm32f3xx_it.o
-    0x080002a4   0x080002a4   0x00000022   Code   RO          114    .text.LL_AHB1_GRP1_EnableClock  gpio_init.o
-    0x080002c6   0x080002c6   0x00000002   PAD
-    0x080002c8   0x080002c8   0x00000022   Code   RO           41    .text.LL_APB1_GRP1_EnableClock  main.o
-    0x080002ea   0x080002ea   0x00000002   PAD
-    0x080002ec   0x080002ec   0x00000022   Code   RO           55    .text.LL_APB2_GRP1_EnableClock  main.o
-    0x0800030e   0x0800030e   0x00000002   PAD
-    0x08000310   0x08000310   0x0000001c   Code   RO           77    .text.LL_FLASH_SetLatency  main.o
-    0x0800032c   0x0800032c   0x00000102   Code   RO          190    .text.LL_GPIO_Init  stm32f3xx_ll_gpio.o
-    0x0800042e   0x0800042e   0x00000002   PAD
-    0x08000430   0x08000430   0x0000007c   Code   RO          198    .text.LL_GPIO_SetAFPin_0_7  stm32f3xx_ll_gpio.o
-    0x080004ac   0x080004ac   0x00000080   Code   RO          200    .text.LL_GPIO_SetAFPin_8_15  stm32f3xx_ll_gpio.o
-    0x0800052c   0x0800052c   0x0000007c   Code   RO          202    .text.LL_GPIO_SetPinMode  stm32f3xx_ll_gpio.o
-    0x080005a8   0x080005a8   0x0000001e   Code   RO          194    .text.LL_GPIO_SetPinOutputType  stm32f3xx_ll_gpio.o
-    0x080005c6   0x080005c6   0x00000002   PAD
-    0x080005c8   0x080005c8   0x0000007c   Code   RO          196    .text.LL_GPIO_SetPinPull  stm32f3xx_ll_gpio.o
-    0x08000644   0x08000644   0x0000007c   Code   RO          192    .text.LL_GPIO_SetPinSpeed  stm32f3xx_ll_gpio.o
-    0x080006c0   0x080006c0   0x00000028   Code   RO          204    .text.LL_GPIO_StructInit  stm32f3xx_ll_gpio.o
-    0x080006e8   0x080006e8   0x00000022   Code   RO           75    .text.LL_GPIO_TogglePin  main.o
-    0x0800070a   0x0800070a   0x00000002   PAD
-    0x0800070c   0x0800070c   0x00000014   Code   RO          123    .text.LL_Init1msTick  stm32f3xx_ll_utils.o
-    0x08000720   0x08000720   0x00000036   Code   RO          125    .text.LL_InitTick   stm32f3xx_ll_utils.o
-    0x08000756   0x08000756   0x00000002   PAD
-    0x08000758   0x08000758   0x00000010   Code   RO          263    .text.LL_RCC_GetAHBPrescaler  stm32f3xx_ll_rcc.o
-    0x08000768   0x08000768   0x00000010   Code   RO          265    .text.LL_RCC_GetAPB1Prescaler  stm32f3xx_ll_rcc.o
-    0x08000778   0x08000778   0x00000010   Code   RO          267    .text.LL_RCC_GetAPB2Prescaler  stm32f3xx_ll_rcc.o
-    0x08000788   0x08000788   0x00000010   Code   RO           93    .text.LL_RCC_GetSysClkSource  main.o
-    0x08000798   0x08000798   0x00000010   Code   RO          221    .text.LL_RCC_GetSysClkSource  stm32f3xx_ll_rcc.o
-    0x080007a8   0x080007a8   0x00000036   Code   RO          229    .text.LL_RCC_GetSystemClocksFreq  stm32f3xx_ll_rcc.o
-    0x080007de   0x080007de   0x00000002   PAD
-    0x080007e0   0x080007e0   0x00000072   Code   RO          239    .text.LL_RCC_GetUSARTClockFreq  stm32f3xx_ll_rcc.o
-    0x08000852   0x08000852   0x00000002   PAD
-    0x08000854   0x08000854   0x0000001e   Code   RO          241    .text.LL_RCC_GetUSARTClockSource  stm32f3xx_ll_rcc.o
-    0x08000872   0x08000872   0x00000002   PAD
-    0x08000874   0x08000874   0x00000012   Code   RO           81    .text.LL_RCC_HSI_Enable  main.o
-    0x08000886   0x08000886   0x00000002   PAD
-    0x08000888   0x08000888   0x00000010   Code   RO           79    .text.LL_RCC_HSI_IsReady  main.o
-    0x08000898   0x08000898   0x00000010   Code   RO          217    .text.LL_RCC_HSI_IsReady  stm32f3xx_ll_rcc.o
-    0x080008a8   0x080008a8   0x00000010   Code   RO          243    .text.LL_RCC_LSE_IsReady  stm32f3xx_ll_rcc.o
-    0x080008b8   0x080008b8   0x00000038   Code   RO           83    .text.LL_RCC_PLL_ConfigDomain_SYS  main.o
-    0x080008f0   0x080008f0   0x00000012   Code   RO           85    .text.LL_RCC_PLL_Enable  main.o
-    0x08000902   0x08000902   0x00000002   PAD
-    0x08000904   0x08000904   0x00000010   Code   RO          269    .text.LL_RCC_PLL_GetMainSource  stm32f3xx_ll_rcc.o
-    0x08000914   0x08000914   0x00000010   Code   RO          273    .text.LL_RCC_PLL_GetMultiplicator  stm32f3xx_ll_rcc.o
-    0x08000924   0x08000924   0x00000010   Code   RO          271    .text.LL_RCC_PLL_GetPrediv  stm32f3xx_ll_rcc.o
-    0x08000934   0x08000934   0x00000010   Code   RO           87    .text.LL_RCC_PLL_IsReady  main.o
-    0x08000944   0x08000944   0x0000001c   Code   RO           89    .text.LL_RCC_SetAHBPrescaler  main.o
-    0x08000960   0x08000960   0x0000001c   Code   RO           95    .text.LL_RCC_SetAPB1Prescaler  main.o
-    0x0800097c   0x0800097c   0x0000001c   Code   RO           97    .text.LL_RCC_SetAPB2Prescaler  main.o
-    0x08000998   0x08000998   0x0000001c   Code   RO           91    .text.LL_RCC_SetSysClkSource  main.o
-    0x080009b4   0x080009b4   0x00000012   Code   RO           57    .text.LL_SPI_Enable  main.o
-    0x080009c6   0x080009c6   0x00000002   PAD
-    0x080009c8   0x080009c8   0x000000ae   Code   RO          346    .text.LL_SPI_Init   stm32f3xx_ll_spi.o
-    0x08000a76   0x08000a76   0x00000002   PAD
-    0x08000a78   0x08000a78   0x00000010   Code   RO           35    .text.LL_SPI_IsActiveFlag_TXE  main.o
-    0x08000a88   0x08000a88   0x00000010   Code   RO          348    .text.LL_SPI_IsEnabled  stm32f3xx_ll_spi.o
-    0x08000a98   0x08000a98   0x00000012   Code   RO          352    .text.LL_SPI_SetCRCPolynomial  stm32f3xx_ll_spi.o
-    0x08000aaa   0x08000aaa   0x00000002   PAD
-    0x08000aac   0x08000aac   0x0000001a   Code   RO          350    .text.LL_SPI_SetRxFIFOThreshold  stm32f3xx_ll_spi.o
-    0x08000ac6   0x08000ac6   0x00000002   PAD
-    0x08000ac8   0x08000ac8   0x00000038   Code   RO          354    .text.LL_SPI_StructInit  stm32f3xx_ll_spi.o
-    0x08000b00   0x08000b00   0x0000001a   Code   RO           37    .text.LL_SPI_TransmitData8  main.o
-    0x08000b1a   0x08000b1a   0x00000002   PAD
-    0x08000b1c   0x08000b1c   0x00000014   Code   RO          129    .text.LL_SetSystemCoreClock  stm32f3xx_ll_utils.o
-    0x08000b30   0x08000b30   0x00000010   Code   RO           73    .text.LL_TIM_ClearFlag_UPDATE  main.o
-    0x08000b40   0x08000b40   0x00000012   Code   RO           61    .text.LL_TIM_EnableCounter  main.o
-    0x08000b52   0x08000b52   0x00000002   PAD
-    0x08000b54   0x08000b54   0x00000012   Code   RO           63    .text.LL_TIM_EnableIT_UPDATE  main.o
-    0x08000b66   0x08000b66   0x00000002   PAD
-    0x08000b68   0x08000b68   0x00000012   Code   RO          383    .text.LL_TIM_GenerateEvent_UPDATE  stm32f3xx_ll_tim.o
-    0x08000b7a   0x08000b7a   0x00000002   PAD
-    0x08000b7c   0x08000b7c   0x00000124   Code   RO          375    .text.LL_TIM_Init   stm32f3xx_ll_tim.o
-    0x08000ca0   0x08000ca0   0x00000010   Code   RO           71    .text.LL_TIM_IsActiveFlag_UPDATE  main.o
-    0x08000cb0   0x08000cb0   0x00000010   Code   RO          377    .text.LL_TIM_SetAutoReload  stm32f3xx_ll_tim.o
-    0x08000cc0   0x08000cc0   0x00000010   Code   RO          379    .text.LL_TIM_SetPrescaler  stm32f3xx_ll_tim.o
-    0x08000cd0   0x08000cd0   0x00000010   Code   RO          381    .text.LL_TIM_SetRepetitionCounter  stm32f3xx_ll_tim.o
-    0x08000ce0   0x08000ce0   0x00000022   Code   RO          373    .text.LL_TIM_StructInit  stm32f3xx_ll_tim.o
-    0x08000d02   0x08000d02   0x00000002   PAD
-    0x08000d04   0x08000d04   0x00000012   Code   RO           43    .text.LL_USART_Enable  main.o
-    0x08000d16   0x08000d16   0x00000002   PAD
-    0x08000d18   0x08000d18   0x0000002a   Code   RO           45    .text.LL_USART_EnableIT_RXNE  main.o
-    0x08000d42   0x08000d42   0x00000002   PAD
-    0x08000d44   0x08000d44   0x000000e0   Code   RO          456    .text.LL_USART_Init  stm32f3xx_ll_usart.o
-    0x08000e24   0x08000e24   0x00000010   Code   RO          458    .text.LL_USART_IsEnabled  stm32f3xx_ll_usart.o
-    0x08000e34   0x08000e34   0x0000000e   Code   RO           67    .text.LL_USART_ReceiveData8  main.o
-    0x08000e42   0x08000e42   0x00000002   PAD
-    0x08000e44   0x08000e44   0x0000005e   Code   RO          464    .text.LL_USART_SetBaudRate  stm32f3xx_ll_usart.o
-    0x08000ea2   0x08000ea2   0x00000002   PAD
-    0x08000ea4   0x08000ea4   0x0000001a   Code   RO          462    .text.LL_USART_SetHWFlowCtrl  stm32f3xx_ll_usart.o
-    0x08000ebe   0x08000ebe   0x00000002   PAD
-    0x08000ec0   0x08000ec0   0x0000001a   Code   RO          460    .text.LL_USART_SetStopBitsLength  stm32f3xx_ll_usart.o
-    0x08000eda   0x08000eda   0x00000002   PAD
-    0x08000edc   0x08000edc   0x0000002c   Code   RO          466    .text.LL_USART_StructInit  stm32f3xx_ll_usart.o
-    0x08000f08   0x08000f08   0x00000004   Code   RO            6    .text.MemManage_Handler  stm32f3xx_it.o
-    0x08000f0c   0x08000f0c   0x00000002   Code   RO            2    .text.NMI_Handler   stm32f3xx_it.o
-    0x08000f0e   0x08000f0e   0x00000002   PAD
-    0x08000f10   0x08000f10   0x0000006c   Code   RO           47    .text.NVIC_EncodePriority  main.o
-    0x08000f7c   0x08000f7c   0x00000002   Code   RO           16    .text.PendSV_Handler  stm32f3xx_it.o
-    0x08000f7e   0x08000f7e   0x00000002   PAD
-    0x08000f80   0x08000f80   0x00000026   Code   RO          233    .text.RCC_GetHCLKClockFreq  stm32f3xx_ll_rcc.o
-    0x08000fa6   0x08000fa6   0x00000002   PAD
-    0x08000fa8   0x08000fa8   0x00000024   Code   RO          235    .text.RCC_GetPCLK1ClockFreq  stm32f3xx_ll_rcc.o
-    0x08000fcc   0x08000fcc   0x00000024   Code   RO          237    .text.RCC_GetPCLK2ClockFreq  stm32f3xx_ll_rcc.o
-    0x08000ff0   0x08000ff0   0x00000056   Code   RO          231    .text.RCC_GetSystemClockFreq  stm32f3xx_ll_rcc.o
-    0x08001046   0x08001046   0x00000002   PAD
-    0x08001048   0x08001048   0x00000096   Code   RO          257    .text.RCC_PLL_GetFreqDomain_SYS  stm32f3xx_ll_rcc.o
-    0x080010de   0x080010de   0x00000002   PAD
-    0x080010e0   0x080010e0   0x00000054   Code   RO           53    .text.SPI_INIT      main.o
-    0x08001134   0x08001134   0x00000002   Code   RO           12    .text.SVC_Handler   stm32f3xx_it.o
-    0x08001136   0x08001136   0x00000002   PAD
-    0x08001138   0x08001138   0x00000002   Code   RO           18    .text.SysTick_Handler  stm32f3xx_it.o
-    0x0800113a   0x0800113a   0x00000002   PAD
-    0x0800113c   0x0800113c   0x00000082   Code   RO           29    .text.SystemClock_Config  main.o
-    0x080011be   0x080011be   0x00000002   PAD
-    0x080011c0   0x080011c0   0x00000096   Code   RO          526    .text.SystemInit    system_stm32f3xx.o
-    0x08001256   0x08001256   0x00000002   PAD
-    0x08001258   0x08001258   0x00000032   Code   RO           69    .text.TIM3_IRQHandler  main.o
-    0x0800128a   0x0800128a   0x00000002   PAD
-    0x0800128c   0x0800128c   0x0000006a   Code   RO           59    .text.TIM_INIT      main.o
-    0x080012f6   0x080012f6   0x00000002   PAD
-    0x080012f8   0x080012f8   0x00000078   Code   RO           39    .text.UART_INIT     main.o
-    0x08001370   0x08001370   0x000000ae   Code   RO           65    .text.USART2_IRQHandler  main.o
-    0x0800141e   0x0800141e   0x00000002   PAD
-    0x08001420   0x08001420   0x00000004   Code   RO           10    .text.UsageFault_Handler  stm32f3xx_it.o
-    0x08001424   0x08001424   0x00000030   Code   RO           51    .text.__NVIC_EnableIRQ  main.o
-    0x08001454   0x08001454   0x00000042   Code   RO           49    .text.__NVIC_SetPriority  main.o
-    0x08001496   0x08001496   0x00000002   PAD
-    0x08001498   0x08001498   0x0000003c   Code   RO           31    .text.__NVIC_SetPriorityGrouping  main.o
-    0x080014d4   0x080014d4   0x0000003e   Code   RO           27    .text.main          main.o
-    0x08001512   0x08001512   0x00000002   PAD
-    0x08001514   0x08001514   0x00000030   Code   RO           33    .text.send_spi_cmd  main.o
-    0x08001544   0x08001544   0x0000000e   Code   RO          569    i.__scatterload_copy  mc_w.l(handlers.o)
-    0x08001552   0x08001552   0x00000002   Code   RO          570    i.__scatterload_null  mc_w.l(handlers.o)
-    0x08001554   0x08001554   0x0000000e   Code   RO          571    i.__scatterload_zeroinit  mc_w.l(handlers.o)
-    0x08001562   0x08001562   0x00000010   Data   RO          531    .rodata.AHBPrescTable  system_stm32f3xx.o
-    0x08001572   0x08001572   0x00000008   Data   RO          532    .rodata.APBPrescTable  system_stm32f3xx.o
-    0x0800157a   0x0800157a   0x00000002   PAD
-    0x0800157c   0x0800157c   0x00000020   Data   RO          568    Region$$Table       anon$$obj.o
+    0x080001ec   0x080001ec   0x000000cc   Code   RO          124    .text.GPIO_INIT     gpio_init.o
+    0x080002b8   0x080002b8   0x00000004   Code   RO            4    .text.HardFault_Handler  stm32f3xx_it.o
+    0x080002bc   0x080002bc   0x00000022   Code   RO          126    .text.LL_AHB1_GRP1_EnableClock  gpio_init.o
+    0x080002de   0x080002de   0x00000002   PAD
+    0x080002e0   0x080002e0   0x00000022   Code   RO           41    .text.LL_APB1_GRP1_EnableClock  main.o
+    0x08000302   0x08000302   0x00000002   PAD
+    0x08000304   0x08000304   0x00000022   Code   RO           55    .text.LL_APB2_GRP1_EnableClock  main.o
+    0x08000326   0x08000326   0x00000002   PAD
+    0x08000328   0x08000328   0x0000001c   Code   RO           89    .text.LL_FLASH_SetLatency  main.o
+    0x08000344   0x08000344   0x00000102   Code   RO          202    .text.LL_GPIO_Init  stm32f3xx_ll_gpio.o
+    0x08000446   0x08000446   0x00000002   PAD
+    0x08000448   0x08000448   0x0000007c   Code   RO          210    .text.LL_GPIO_SetAFPin_0_7  stm32f3xx_ll_gpio.o
+    0x080004c4   0x080004c4   0x00000080   Code   RO          212    .text.LL_GPIO_SetAFPin_8_15  stm32f3xx_ll_gpio.o
+    0x08000544   0x08000544   0x0000007c   Code   RO          214    .text.LL_GPIO_SetPinMode  stm32f3xx_ll_gpio.o
+    0x080005c0   0x080005c0   0x0000001e   Code   RO          206    .text.LL_GPIO_SetPinOutputType  stm32f3xx_ll_gpio.o
+    0x080005de   0x080005de   0x00000002   PAD
+    0x080005e0   0x080005e0   0x0000007c   Code   RO          208    .text.LL_GPIO_SetPinPull  stm32f3xx_ll_gpio.o
+    0x0800065c   0x0800065c   0x0000007c   Code   RO          204    .text.LL_GPIO_SetPinSpeed  stm32f3xx_ll_gpio.o
+    0x080006d8   0x080006d8   0x00000028   Code   RO          216    .text.LL_GPIO_StructInit  stm32f3xx_ll_gpio.o
+    0x08000700   0x08000700   0x00000022   Code   RO           87    .text.LL_GPIO_TogglePin  main.o
+    0x08000722   0x08000722   0x00000002   PAD
+    0x08000724   0x08000724   0x00000014   Code   RO          135    .text.LL_Init1msTick  stm32f3xx_ll_utils.o
+    0x08000738   0x08000738   0x00000036   Code   RO          137    .text.LL_InitTick   stm32f3xx_ll_utils.o
+    0x0800076e   0x0800076e   0x00000002   PAD
+    0x08000770   0x08000770   0x00000010   Code   RO          275    .text.LL_RCC_GetAHBPrescaler  stm32f3xx_ll_rcc.o
+    0x08000780   0x08000780   0x00000010   Code   RO          277    .text.LL_RCC_GetAPB1Prescaler  stm32f3xx_ll_rcc.o
+    0x08000790   0x08000790   0x00000010   Code   RO          279    .text.LL_RCC_GetAPB2Prescaler  stm32f3xx_ll_rcc.o
+    0x080007a0   0x080007a0   0x00000010   Code   RO          105    .text.LL_RCC_GetSysClkSource  main.o
+    0x080007b0   0x080007b0   0x00000010   Code   RO          233    .text.LL_RCC_GetSysClkSource  stm32f3xx_ll_rcc.o
+    0x080007c0   0x080007c0   0x00000036   Code   RO          241    .text.LL_RCC_GetSystemClocksFreq  stm32f3xx_ll_rcc.o
+    0x080007f6   0x080007f6   0x00000002   PAD
+    0x080007f8   0x080007f8   0x00000072   Code   RO          251    .text.LL_RCC_GetUSARTClockFreq  stm32f3xx_ll_rcc.o
+    0x0800086a   0x0800086a   0x00000002   PAD
+    0x0800086c   0x0800086c   0x0000001e   Code   RO          253    .text.LL_RCC_GetUSARTClockSource  stm32f3xx_ll_rcc.o
+    0x0800088a   0x0800088a   0x00000002   PAD
+    0x0800088c   0x0800088c   0x00000012   Code   RO           93    .text.LL_RCC_HSI_Enable  main.o
+    0x0800089e   0x0800089e   0x00000002   PAD
+    0x080008a0   0x080008a0   0x00000010   Code   RO           91    .text.LL_RCC_HSI_IsReady  main.o
+    0x080008b0   0x080008b0   0x00000010   Code   RO          229    .text.LL_RCC_HSI_IsReady  stm32f3xx_ll_rcc.o
+    0x080008c0   0x080008c0   0x00000010   Code   RO          255    .text.LL_RCC_LSE_IsReady  stm32f3xx_ll_rcc.o
+    0x080008d0   0x080008d0   0x00000038   Code   RO           95    .text.LL_RCC_PLL_ConfigDomain_SYS  main.o
+    0x08000908   0x08000908   0x00000012   Code   RO           97    .text.LL_RCC_PLL_Enable  main.o
+    0x0800091a   0x0800091a   0x00000002   PAD
+    0x0800091c   0x0800091c   0x00000010   Code   RO          281    .text.LL_RCC_PLL_GetMainSource  stm32f3xx_ll_rcc.o
+    0x0800092c   0x0800092c   0x00000010   Code   RO          285    .text.LL_RCC_PLL_GetMultiplicator  stm32f3xx_ll_rcc.o
+    0x0800093c   0x0800093c   0x00000010   Code   RO          283    .text.LL_RCC_PLL_GetPrediv  stm32f3xx_ll_rcc.o
+    0x0800094c   0x0800094c   0x00000010   Code   RO           99    .text.LL_RCC_PLL_IsReady  main.o
+    0x0800095c   0x0800095c   0x0000001c   Code   RO          101    .text.LL_RCC_SetAHBPrescaler  main.o
+    0x08000978   0x08000978   0x0000001c   Code   RO          107    .text.LL_RCC_SetAPB1Prescaler  main.o
+    0x08000994   0x08000994   0x0000001c   Code   RO          109    .text.LL_RCC_SetAPB2Prescaler  main.o
+    0x080009b0   0x080009b0   0x0000001c   Code   RO          103    .text.LL_RCC_SetSysClkSource  main.o
+    0x080009cc   0x080009cc   0x00000012   Code   RO           57    .text.LL_SPI_Enable  main.o
+    0x080009de   0x080009de   0x00000002   PAD
+    0x080009e0   0x080009e0   0x000000ae   Code   RO          358    .text.LL_SPI_Init   stm32f3xx_ll_spi.o
+    0x08000a8e   0x08000a8e   0x00000002   PAD
+    0x08000a90   0x08000a90   0x00000010   Code   RO           35    .text.LL_SPI_IsActiveFlag_TXE  main.o
+    0x08000aa0   0x08000aa0   0x00000010   Code   RO          360    .text.LL_SPI_IsEnabled  stm32f3xx_ll_spi.o
+    0x08000ab0   0x08000ab0   0x00000012   Code   RO          364    .text.LL_SPI_SetCRCPolynomial  stm32f3xx_ll_spi.o
+    0x08000ac2   0x08000ac2   0x00000002   PAD
+    0x08000ac4   0x08000ac4   0x0000001a   Code   RO          362    .text.LL_SPI_SetRxFIFOThreshold  stm32f3xx_ll_spi.o
+    0x08000ade   0x08000ade   0x00000002   PAD
+    0x08000ae0   0x08000ae0   0x00000038   Code   RO          366    .text.LL_SPI_StructInit  stm32f3xx_ll_spi.o
+    0x08000b18   0x08000b18   0x0000001a   Code   RO           37    .text.LL_SPI_TransmitData8  main.o
+    0x08000b32   0x08000b32   0x00000002   PAD
+    0x08000b34   0x08000b34   0x00000014   Code   RO          141    .text.LL_SetSystemCoreClock  stm32f3xx_ll_utils.o
+    0x08000b48   0x08000b48   0x00000010   Code   RO           85    .text.LL_TIM_ClearFlag_UPDATE  main.o
+    0x08000b58   0x08000b58   0x00000012   Code   RO           61    .text.LL_TIM_EnableCounter  main.o
+    0x08000b6a   0x08000b6a   0x00000002   PAD
+    0x08000b6c   0x08000b6c   0x00000012   Code   RO           63    .text.LL_TIM_EnableIT_UPDATE  main.o
+    0x08000b7e   0x08000b7e   0x00000002   PAD
+    0x08000b80   0x08000b80   0x00000012   Code   RO          395    .text.LL_TIM_GenerateEvent_UPDATE  stm32f3xx_ll_tim.o
+    0x08000b92   0x08000b92   0x00000002   PAD
+    0x08000b94   0x08000b94   0x00000124   Code   RO          387    .text.LL_TIM_Init   stm32f3xx_ll_tim.o
+    0x08000cb8   0x08000cb8   0x00000010   Code   RO           83    .text.LL_TIM_IsActiveFlag_UPDATE  main.o
+    0x08000cc8   0x08000cc8   0x00000010   Code   RO          389    .text.LL_TIM_SetAutoReload  stm32f3xx_ll_tim.o
+    0x08000cd8   0x08000cd8   0x00000010   Code   RO          391    .text.LL_TIM_SetPrescaler  stm32f3xx_ll_tim.o
+    0x08000ce8   0x08000ce8   0x00000010   Code   RO          393    .text.LL_TIM_SetRepetitionCounter  stm32f3xx_ll_tim.o
+    0x08000cf8   0x08000cf8   0x00000022   Code   RO          385    .text.LL_TIM_StructInit  stm32f3xx_ll_tim.o
+    0x08000d1a   0x08000d1a   0x00000002   PAD
+    0x08000d1c   0x08000d1c   0x00000012   Code   RO           43    .text.LL_USART_Enable  main.o
+    0x08000d2e   0x08000d2e   0x00000002   PAD
+    0x08000d30   0x08000d30   0x0000002a   Code   RO           45    .text.LL_USART_EnableIT_RXNE  main.o
+    0x08000d5a   0x08000d5a   0x00000002   PAD
+    0x08000d5c   0x08000d5c   0x000000e0   Code   RO          468    .text.LL_USART_Init  stm32f3xx_ll_usart.o
+    0x08000e3c   0x08000e3c   0x00000010   Code   RO          470    .text.LL_USART_IsEnabled  stm32f3xx_ll_usart.o
+    0x08000e4c   0x08000e4c   0x0000000e   Code   RO           79    .text.LL_USART_ReceiveData8  main.o
+    0x08000e5a   0x08000e5a   0x00000002   PAD
+    0x08000e5c   0x08000e5c   0x0000005e   Code   RO          476    .text.LL_USART_SetBaudRate  stm32f3xx_ll_usart.o
+    0x08000eba   0x08000eba   0x00000002   PAD
+    0x08000ebc   0x08000ebc   0x0000001a   Code   RO          474    .text.LL_USART_SetHWFlowCtrl  stm32f3xx_ll_usart.o
+    0x08000ed6   0x08000ed6   0x00000002   PAD
+    0x08000ed8   0x08000ed8   0x0000001a   Code   RO          472    .text.LL_USART_SetStopBitsLength  stm32f3xx_ll_usart.o
+    0x08000ef2   0x08000ef2   0x00000002   PAD
+    0x08000ef4   0x08000ef4   0x0000002c   Code   RO          478    .text.LL_USART_StructInit  stm32f3xx_ll_usart.o
+    0x08000f20   0x08000f20   0x00000004   Code   RO            6    .text.MemManage_Handler  stm32f3xx_it.o
+    0x08000f24   0x08000f24   0x00000002   Code   RO            2    .text.NMI_Handler   stm32f3xx_it.o
+    0x08000f26   0x08000f26   0x00000002   PAD
+    0x08000f28   0x08000f28   0x0000006c   Code   RO           47    .text.NVIC_EncodePriority  main.o
+    0x08000f94   0x08000f94   0x00000002   Code   RO           16    .text.PendSV_Handler  stm32f3xx_it.o
+    0x08000f96   0x08000f96   0x00000002   PAD
+    0x08000f98   0x08000f98   0x00000026   Code   RO          245    .text.RCC_GetHCLKClockFreq  stm32f3xx_ll_rcc.o
+    0x08000fbe   0x08000fbe   0x00000002   PAD
+    0x08000fc0   0x08000fc0   0x00000024   Code   RO          247    .text.RCC_GetPCLK1ClockFreq  stm32f3xx_ll_rcc.o
+    0x08000fe4   0x08000fe4   0x00000024   Code   RO          249    .text.RCC_GetPCLK2ClockFreq  stm32f3xx_ll_rcc.o
+    0x08001008   0x08001008   0x00000056   Code   RO          243    .text.RCC_GetSystemClockFreq  stm32f3xx_ll_rcc.o
+    0x0800105e   0x0800105e   0x00000002   PAD
+    0x08001060   0x08001060   0x00000096   Code   RO          269    .text.RCC_PLL_GetFreqDomain_SYS  stm32f3xx_ll_rcc.o
+    0x080010f6   0x080010f6   0x00000002   PAD
+    0x080010f8   0x080010f8   0x00000054   Code   RO           53    .text.SPI_INIT      main.o
+    0x0800114c   0x0800114c   0x00000002   Code   RO           12    .text.SVC_Handler   stm32f3xx_it.o
+    0x0800114e   0x0800114e   0x00000002   PAD
+    0x08001150   0x08001150   0x00000002   Code   RO           18    .text.SysTick_Handler  stm32f3xx_it.o
+    0x08001152   0x08001152   0x00000002   PAD
+    0x08001154   0x08001154   0x00000082   Code   RO           29    .text.SystemClock_Config  main.o
+    0x080011d6   0x080011d6   0x00000002   PAD
+    0x080011d8   0x080011d8   0x00000096   Code   RO          538    .text.SystemInit    system_stm32f3xx.o
+    0x0800126e   0x0800126e   0x00000002   PAD
+    0x08001270   0x08001270   0x00000032   Code   RO           81    .text.TIM3_IRQHandler  main.o
+    0x080012a2   0x080012a2   0x00000002   PAD
+    0x080012a4   0x080012a4   0x0000006a   Code   RO           59    .text.TIM_INIT      main.o
+    0x0800130e   0x0800130e   0x00000002   PAD
+    0x08001310   0x08001310   0x00000078   Code   RO           39    .text.UART_INIT     main.o
+    0x08001388   0x08001388   0x000000ae   Code   RO           77    .text.USART2_IRQHandler  main.o
+    0x08001436   0x08001436   0x00000002   PAD
+    0x08001438   0x08001438   0x00000004   Code   RO           10    .text.UsageFault_Handler  stm32f3xx_it.o
+    0x0800143c   0x0800143c   0x00000030   Code   RO           51    .text.__NVIC_EnableIRQ  main.o
+    0x0800146c   0x0800146c   0x00000042   Code   RO           49    .text.__NVIC_SetPriority  main.o
+    0x080014ae   0x080014ae   0x00000002   PAD
+    0x080014b0   0x080014b0   0x0000003c   Code   RO           31    .text.__NVIC_SetPriorityGrouping  main.o
+    0x080014ec   0x080014ec   0x0000003e   Code   RO           27    .text.main          main.o
+    0x0800152a   0x0800152a   0x00000002   PAD
+    0x0800152c   0x0800152c   0x00000030   Code   RO           33    .text.send_spi_cmd  main.o
+    0x0800155c   0x0800155c   0x0000000e   Code   RO          581    i.__scatterload_copy  mc_w.l(handlers.o)
+    0x0800156a   0x0800156a   0x00000002   Code   RO          582    i.__scatterload_null  mc_w.l(handlers.o)
+    0x0800156c   0x0800156c   0x0000000e   Code   RO          583    i.__scatterload_zeroinit  mc_w.l(handlers.o)
+    0x0800157a   0x0800157a   0x00000010   Data   RO          543    .rodata.AHBPrescTable  system_stm32f3xx.o
+    0x0800158a   0x0800158a   0x00000008   Data   RO          544    .rodata.APBPrescTable  system_stm32f3xx.o
+    0x08001592   0x08001592   0x00000002   PAD
+    0x08001594   0x08001594   0x00000020   Data   RO          580    Region$$Table       anon$$obj.o
 
 
-    Execution Region RW_IRAM1 (Exec base: 0x20000000, Load base: 0x080015a0, Size: 0x00000418, Max: 0x00003000, ABSOLUTE)
+    Execution Region RW_IRAM1 (Exec base: 0x20000000, Load base: 0x080015b8, Size: 0x00000418, Max: 0x00003000, ABSOLUTE)
 
     Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
 
-    0x20000000   0x080015a0   0x00000004   Data   RW          530    .data.SystemCoreClock  system_stm32f3xx.o
-    0x20000004   0x080015a4   0x00000004   PAD
-    0x20000008        -       0x00000001   Zero   RW          101    .bss.current_spi_cmd  main.o
-    0x20000009   0x080015a4   0x00000003   PAD
-    0x2000000c        -       0x00000004   Zero   RW          103    .bss.encoded_priority  main.o
-    0x20000010        -       0x00000004   Zero   RW          102    .bss.priority_grouping  main.o
-    0x20000014   0x080015a4   0x00000004   PAD
-    0x20000018        -       0x00000400   Zero   RW          539    STACK               startup_stm32f334x8.o
+    0x20000000   0x080015b8   0x00000004   Data   RW          542    .data.SystemCoreClock  system_stm32f3xx.o
+    0x20000004   0x080015bc   0x00000004   PAD
+    0x20000008        -       0x00000001   Zero   RW          113    .bss.current_spi_cmd  main.o
+    0x20000009   0x080015bc   0x00000003   PAD
+    0x2000000c        -       0x00000004   Zero   RW          115    .bss.encoded_priority  main.o
+    0x20000010        -       0x00000004   Zero   RW          114    .bss.priority_grouping  main.o
+    0x20000014   0x080015bc   0x00000004   PAD
+    0x20000018        -       0x00000400   Zero   RW          551    STACK               startup_stm32f334x8.o
 
 
 ==============================================================================
@@ -1375,8 +1401,8 @@ Image component sizes
 
       Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Object Name
 
-       212          0          0          0          0       1817   gpio_init.o
-      1640          0          0          0          9      10972   main.o
+       238          0          0          0          0       1832   gpio_init.o
+      1640          0          0          0          9      13409   main.o
         36          8        392          0       1024        876   startup_stm32f334x8.o
         26          0          0          0          0       1036   stm32f3xx_it.o
        952          0          0          0          0       4634   stm32f3xx_ll_gpio.o
@@ -1388,9 +1414,9 @@ Image component sizes
        150          0         24          4          0       2192   system_stm32f3xx.o
 
     ----------------------------------------------------------------------
-      4996         12        450          4       1044      51520   Object Totals
+      5020         12        450          4       1044      53972   Object Totals
          0          0         32          0          0          0   (incl. Generated)
-        86          0          2          0         11          0   (incl. Padding)
+        84          0          2          0         11          0   (incl. Padding)
 
     ----------------------------------------------------------------------
 
@@ -1427,15 +1453,15 @@ Image component sizes
 
       Code (inc. data)   RO Data    RW Data    ZI Data      Debug   
 
-      5082         28        450          4       1044      51612   Grand Totals
-      5082         28        450          4       1044      51612   ELF Image Totals
-      5082         28        450          4          0          0   ROM Totals
+      5106         28        450          4       1044      54064   Grand Totals
+      5106         28        450          4       1044      54064   ELF Image Totals
+      5106         28        450          4          0          0   ROM Totals
 
 ==============================================================================
 
-    Total RO  Size (Code + RO Data)                 5532 (   5.40kB)
+    Total RO  Size (Code + RO Data)                 5556 (   5.43kB)
     Total RW  Size (RW Data + ZI Data)              1048 (   1.02kB)
-    Total ROM Size (Code + RO Data + RW Data)       5536 (   5.41kB)
+    Total ROM Size (Code + RO Data + RW Data)       5560 (   5.43kB)
 
 ==============================================================================
 
